@@ -2,8 +2,8 @@
 
    Sources: ~/Documents/SaurabhBrain/Me/about.md, the GitHub profile README
    (github.com/K-sau07) and each project's repo. No number appears here that isn't
-   published somewhere I can point to. The current employer is named only in
-   Experience (and on the résumé), never in the headline copy. */
+   published somewhere I can point to. Experience follows the résumé
+   (Saurabh_Kashyap_Resume_TA_Impact.pdf, Dec 2026). */
 
 import { SITE_URL } from "./site";
 
@@ -88,6 +88,12 @@ export const sensei = {
     "Untrusted code runs in gVisor on a separate host, with no network and hard time and memory limits.",
     "Nothing changes without a person approving the plan; risky plans need two. Fixes ship as pull requests.",
     "Spend is capped per person, per org and globally.",
+  ],
+  /** from the résumé */
+  scale: [
+    "Indexed 2.1M lines across 11.4K files in about 3.5 minutes with cached embeddings",
+    "4,600+ automated tests across the platform",
+    "OAuth 2.1-secured MCP tools, and gVisor sandboxing for AI code execution",
   ],
   stack: ["FastAPI", "Postgres + pgvector + BM25", "Celery + Redis", "tree-sitter", "Next.js", "Docker + gVisor", "MCP"],
   /** CrossLayerBench v1, hop recall, from reposensei.com/benchmarks */
@@ -207,18 +213,27 @@ export interface Role {
 
 export const experience: Role[] = [
   {
-    title: "Software Engineer",
-    org: "ServiceNow",
-    where: "Massachusetts",
-    when: "Feb 2026 to now",
+    title: "AI Software Engineer",
+    org: "Humanitarians AI",
+    where: "Project OPTIMUS",
+    when: "Sep 2026 to now",
     bullets: [
-      "Moved the workflow microservices behind Spring Cloud Gateway, so every client has one consistent way in.",
-      "Nightly workflow sync with Spring Batch and S3: parallel chunks, validation, and errors that skip a record instead of failing the run.",
-      "Redis cache-aside reads and TTL tuning, so reporting stops asking MySQL the same question twice.",
-      "Composite indexes and query rewrites behind the reporting dashboards.",
-      "Centralized ELK logging and Kibana alerts across the services with QA and DevOps.",
+      "Built a Python dependency analyzer with ASTs and Jedi type inference, raising evidence coverage from 33% to between 79% and 92% across 4,815 definitions in five open-source repositories.",
+      "Engineered an LLM evaluation harness and an evidence-matching verifier for missing-evidence recognition: 679 benchmark tasks and 1,149 graded items.",
+      "Redesigned the benchmark tasks to remove a static-analysis shortcut, taking baseline F1 from 1.000 to 0.000 so the score measures the model, not the shortcut.",
     ],
-    stack: "Java · Spring Boot · Spring Cloud Gateway · Spring Batch · Redis · S3 · MySQL · ELK",
+    stack: "Python · ASTs · Jedi · LLM evaluation",
+  },
+  {
+    title: "Graduate Teaching Assistant",
+    org: "Northeastern University",
+    where: "Boston, MA",
+    when: "Jan 2026 to Apr 2026",
+    bullets: [
+      "Mentored 25+ graduate students on system design, OOP, SOLID principles and Redis caching, working through architectural bottlenecks with them.",
+      "Sped up 20+ student projects with Claude Code, MCP integrations and AI-assisted debugging, cutting implementation time by about 25%.",
+    ],
+    stack: "System design · OOP · SOLID · Redis · Claude Code · MCP",
   },
   {
     title: "Software Development Engineer",
@@ -226,22 +241,22 @@ export const experience: Role[] = [
     where: "Gurugram, India",
     when: "Mar 2022 to Jul 2024",
     bullets: [
-      "Java and Spring Boot REST APIs for SMC's mutual fund platform: fund discovery, order placement and transaction tracking.",
-      "Scheduled jobs that check BSE StAR MF payment status and move pending orders forward.",
-      "Made fund search fast with Redis caching, SQL tuning and connection pooling.",
-      "Spring Batch reconciliation with S3 and OpenSearch that flags orders that don't match.",
-      "React dashboards for fund discovery, and order flows for SIP, SWP, STP, lump sum and redemption.",
+      "Delivered 10+ Java and Spring Boot REST APIs for SMC's mutual fund platform: fund discovery, order placement and transaction tracking.",
+      "Automated BSE StAR MF payment-status checks with cron jobs every ~30 minutes, moving pending orders forward from exchange responses.",
+      "Cut fund-search API latency from 650 ms to 480 ms (26%) with Redis caching, SQL tuning and connection pooling.",
+      "Spring Batch reconciliation with S3 and OpenSearch that flags unmatched order IDs and handles transient failures.",
+      "React fund-discovery dashboards with search filters and performance charts, and order flows for 5 investment types.",
     ],
     stack: "Java · Spring Boot · Spring Batch · React · Redis · S3 · OpenSearch · SQL",
   },
 ];
 
 export const skills: [string, string[]][] = [
-  ["Languages", ["Java", "Python", "SQL", "JavaScript", "TypeScript"]],
-  ["Backend & AI", ["Spring Boot", "Spring Batch", "Spring Cloud Gateway", "Spring Data JPA", "FastAPI", "Spring AI", "RAG", "MCP"]],
-  ["Cloud & data", ["AWS", "Terraform", "Docker", "PostgreSQL", "MySQL", "Redis", "pgvector", "OpenSearch", "Kafka"]],
-  ["Frontend", ["React", "Next.js", "HTML/CSS"]],
-  ["Practice", ["System design", "Low-level design", "SOLID", "Design patterns", "JUnit", "Mockito", "CI/CD", "GitHub Actions", "ELK"]],
+  ["Languages & frontend", ["Java", "Python", "SQL", "JavaScript", "TypeScript", "React", "Next.js", "HTML/CSS"]],
+  ["Backend & AI", ["Spring Boot", "Spring Batch", "Spring Cloud Gateway", "Spring Data JPA", "REST APIs", "FastAPI", "Spring AI", "RAG", "MCP"]],
+  ["Design & architecture", ["System design", "Low-level design", "OOP", "SOLID", "Design patterns"]],
+  ["Cloud & data", ["AWS (EC2, S3, RDS, Lambda, CloudWatch)", "Terraform", "Docker", "MySQL", "PostgreSQL", "Redis", "pgvector", "OpenSearch", "Kafka"]],
+  ["Developer tools", ["Git", "GitHub Actions", "Jenkins", "CI/CD", "JUnit", "Mockito", "ELK Stack", "Kibana", "OAuth 2.1"]],
 ];
 
 export const education = [
@@ -251,7 +266,7 @@ export const education = [
 
 export const certifications = [
   "AWS Certified Solutions Architect",
-  "Spring Professional",
+  "Spring Professional Certification",
   "Claude Certified Architect",
 ];
 

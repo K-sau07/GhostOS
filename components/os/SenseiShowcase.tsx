@@ -169,6 +169,13 @@ export default function SenseiShowcase() {
   web (Next.js) ─────┘   Redis queues ─▶ workers (Celery): parse, embed, graph, index,
                                          Ask and Fix agents ─▶ Docker + gVisor sandbox`}
         </pre>
+        <ul className="space-y-2">
+          {sensei.scale.map((x) => (
+            <li key={x} className="flex gap-3 text-[14.5px] leading-[1.6]">
+              <span aria-hidden className="mt-[9px] h-1 w-1 shrink-0 rounded-full bg-accent" />{x}
+            </li>
+          ))}
+        </ul>
         <ul className="flex flex-wrap gap-1.5">
           {sensei.stack.map((t) => (
             <li key={t} className="rounded-md border border-line bg-bg px-2 py-0.5 font-mono text-[11.5px]">{t}</li>
