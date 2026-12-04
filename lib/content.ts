@@ -91,7 +91,7 @@ export const sensei = {
   ],
   /** from the résumé */
   scale: [
-    "Indexed 2.1M lines across 11.4K files in about 3.5 minutes with cached embeddings",
+    "Indexed 2.1M lines across 11.4K files in 3.5 minutes with cached embeddings",
     "4,600+ automated tests across the platform",
     "OAuth 2.1-secured MCP tools, and gVisor sandboxing for AI code execution",
   ],
@@ -242,7 +242,7 @@ export const experience: Role[] = [
     when: "Mar 2023 to Jul 2024",
     bullets: [
       "Delivered 10+ Java and Spring Boot REST APIs for SMC's mutual fund platform: fund discovery, order placement and transaction tracking.",
-      "Automated BSE StAR MF payment-status checks with cron jobs every ~30 minutes, moving pending orders forward from exchange responses.",
+      "Automated BSE StAR MF payment-status checks with cron jobs every 30 minutes, moving pending orders forward from exchange responses.",
       "Cut fund-search API latency from 650 ms to 480 ms (26%) with Redis caching, SQL tuning and connection pooling.",
       "Spring Batch reconciliation with S3 and OpenSearch that flags unmatched order IDs and handles transient failures.",
       "React fund-discovery dashboards with search filters and performance charts, and order flows for 5 investment types.",
