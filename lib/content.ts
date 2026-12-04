@@ -239,7 +239,7 @@ export const experience: Role[] = [
     title: "Software Development Engineer",
     org: "Bhardwaj Tech IT Solutions",
     where: "Gurugram, India",
-    when: "Mar 2022 to Jul 2024",
+    when: "Mar 2023 to Jul 2024",
     bullets: [
       "Delivered 10+ Java and Spring Boot REST APIs for SMC's mutual fund platform: fund discovery, order placement and transaction tracking.",
       "Automated BSE StAR MF payment-status checks with cron jobs every ~30 minutes, moving pending orders forward from exchange responses.",
@@ -248,6 +248,19 @@ export const experience: Role[] = [
       "React fund-discovery dashboards with search filters and performance charts, and order flows for 5 investment types.",
     ],
     stack: "Java · Spring Boot · Spring Batch · React · Redis · S3 · OpenSearch · SQL",
+  },
+  {
+    title: "Software Development Engineer",
+    org: "Neon IT Systems",
+    where: "Gurugram, India",
+    when: "Mar 2022 to Mar 2023",
+    bullets: [
+      "Built REST CRUD endpoints and React form components for an internal inventory and order-management app in Java, Spring Boot and React.",
+      "Tuned PostgreSQL queries and ran schema migrations while fixing data-validation and pagination bugs in core reports, cutting report load time by 40%.",
+      "Wrote JUnit and Mockito unit and integration tests, raising service-layer coverage from 40% to 80% and catching regressions before QA.",
+      "Triaged production and staging bugs, standardized API error responses, and documented request and response payloads for frontend and QA.",
+    ],
+    stack: "Java · Spring Boot · React · PostgreSQL · JUnit · Mockito",
   },
 ];
 
