@@ -7,7 +7,7 @@ import "./globals.css";
 
 const TITLE = "Saurabh Kashyap · Software Engineer";
 const DESCRIPTION =
-  "Saurabh Kashyap is a software engineer in Boston. I build software, and the tools " +
+  "Saurabh Kashyap, software engineer in Boston. I build software, and the tools " +
   "that help people understand it, like repo-sensei, a search engine for your whole codebase.";
 
 export const metadata: Metadata = {
