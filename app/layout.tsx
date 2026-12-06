@@ -7,8 +7,8 @@ import "./globals.css";
 
 const TITLE = "Saurabh Kashyap · Software Engineer";
 const DESCRIPTION =
-  "Software engineer in Boston. I build software, and the tools that help people " +
-  "understand it, like repo-sensei, a search engine for your whole codebase.";
+  "Saurabh Kashyap is a software engineer in Boston. I build software, and the tools " +
+  "that help people understand it, like repo-sensei, a search engine for your whole codebase.";
 
 export const metadata: Metadata = {
   // Unfurlers (LinkedIn, Slack, iMessage) need absolute image URLs.
@@ -39,16 +39,28 @@ export const viewport: Viewport = {
   ],
 };
 
+// Person tells Google who the site is about; WebSite gives results the site name.
 const person = {
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": `${SITE_URL}/#person`,
   name: profile.name,
   url: SITE_URL,
+  image: `${SITE_URL}/avatar.webp`,
+  description: DESCRIPTION,
   jobTitle: "Software Engineer",
+  knowsAbout: ["Java", "Spring Boot", "Python", "React", "AWS", "System design", "Large language models"],
   email: `mailto:${profile.email}`,
   address: { "@type": "PostalAddress", addressLocality: "Boston", addressRegion: "MA", addressCountry: "US" },
   alumniOf: { "@type": "CollegeOrUniversity", name: "Northeastern University" },
-  sameAs: [profile.linkedin, profile.github, "https://reposensei.com"],
+  sameAs: [profile.linkedin, profile.github, "https://leetcode.com/u/CodeBreaker0708/", "https://reposensei.com"],
+};
+const website = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: profile.name,
+  url: SITE_URL,
+  author: { "@id": `${SITE_URL}/#person` },
 };
 
 /* Runs before first paint. `js` lets CSS hold animations until they're on
@@ -67,7 +79,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <script dangerouslySetInnerHTML={{ __html: early }} />
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(person) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify([person, website]) }}
         />
       </head>
       <body>
