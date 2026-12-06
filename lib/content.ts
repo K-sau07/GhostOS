@@ -16,7 +16,7 @@ export const profile = {
   now: { label: "reposensei.com", href: "https://reposensei.com" },
   email: "saurabh.k@itjobinbox.com",
   github: "https://github.com/K-sau07",
-  linkedin: "https://www.linkedin.com/in/saurabh-kashyap-b5a4ab22a/",
+  linkedin: "https://www.linkedin.com/in/saurabhkashyapswe",
   resume: "/resume.pdf",
   stack: "Java · Spring · Python · TypeScript · Postgres · AWS",
   open: "Open to software engineering roles. Boston, happy to relocate.",
