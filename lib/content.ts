@@ -14,7 +14,7 @@ export const profile = {
   line: "I build software, and the tools that help people understand it.",
   facts: ["3+ years building software", "M.S. Northeastern University"],
   now: { label: "reposensei.com", href: "https://reposensei.com" },
-  email: "saurabh.k@itjobinbox.com",
+  email: "kashyap.sau@northeastern.edu",
   github: "https://github.com/K-sau07",
   linkedin: "https://www.linkedin.com/in/saurabhkashyapswe",
   resume: "/resume.pdf",
