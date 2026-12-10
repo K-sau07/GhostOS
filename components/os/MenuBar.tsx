@@ -82,6 +82,7 @@ export default function MenuBar() {
     ],
     Help: [
       { label: `Email ${profile.name.split(" ")[0]}`, onSelect: () => openUrl(`mailto:${profile.email}`) },
+      { label: "Book a Call", onSelect: () => openUrl(profile.call) },
       { label: "Download Résumé", onSelect: () => openUrl(profile.resume) },
     ],
   };

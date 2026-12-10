@@ -18,6 +18,7 @@ const footLinks = [
   { label: "reposensei.com", href: profile.now.href },
   { label: "LinkedIn", href: profile.linkedin },
   { label: profile.email, href: `mailto:${profile.email}` },
+  { label: "book a call", href: profile.call },
   { label: "résumé (pdf)", href: profile.resume },
 ];
 

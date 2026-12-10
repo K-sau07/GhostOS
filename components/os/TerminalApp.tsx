@@ -149,7 +149,7 @@ export default function TerminalApp() {
       }
       case "mission": useOS.getState().setMission(true); out.push("mission control. esc to leave."); break;
       case "contact":
-        out.push(profile.email, profile.linkedin, profile.github);
+        out.push(profile.email, profile.call, profile.linkedin, profile.github);
         break;
       case "theme":
         if (arg === "light" || arg === "dark") { setTheme(arg); out.push(`theme: ${arg}`); }

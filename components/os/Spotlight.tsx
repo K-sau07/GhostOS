@@ -29,6 +29,7 @@ const POOL: Hit[] = [
   { key: "l-gh", title: "GitHub", kind: "link", words: "code source", run: () => openUrl(profile.github) },
   { key: "l-li", title: "LinkedIn", kind: "link", words: "profile", run: () => openUrl(profile.linkedin) },
   { key: "l-em", title: "Email", kind: "link", words: `contact ${profile.email}`, run: () => openUrl(`mailto:${profile.email}`) },
+  { key: "l-cal", title: "Book a call", kind: "link", words: "meeting chat schedule calendar cal.com", run: () => openUrl(profile.call) },
 ];
 
 export default function Spotlight() {

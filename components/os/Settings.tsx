@@ -103,6 +103,7 @@ function Overview({ go }: { go: (s: SectionId) => void }) {
           <Row k="LinkedIn" href={profile.linkedin}>saurabhkashyapswe</Row>
           <Row k="GitHub" href={profile.github}>K-sau07</Row>
           <Row k="Email" href={`mailto:${profile.email}`}>{profile.email}</Row>
+          <Row k="Book a call" href={profile.call}>cal.com/saurabhkashyap</Row>
         </Group>
       </div>
     </div>
@@ -180,6 +181,7 @@ function Contact() {
     <Pane title="Contact" sub={profile.open}>
       <Group>
         <Row k="Email" href={`mailto:${profile.email}`}>{profile.email}</Row>
+        <Row k="Book a call" href={profile.call}>cal.com/saurabhkashyap</Row>
         <Row k="LinkedIn" href={profile.linkedin}>saurabhkashyapswe</Row>
         <Row k="GitHub" href={profile.github}>K-sau07</Row>
         <Row k="repo-sensei" href={sensei.href}>reposensei.com</Row>
